@@ -6,7 +6,7 @@ Created by **3amer al3otaibi**.
 
 ## Download
 
-[**Latest official release**](https://github.com/ahalotaibi/APK-Watch/releases/latest) · [APK Watch 1.1 APK](https://github.com/ahalotaibi/APK-Watch/releases/download/v1.1/APK-Watch-1.1.apk)
+[**Latest official release**](https://github.com/ahalotaibi/APK-Watch/releases/latest) · [APK Watch 1.1.8 APK](https://github.com/ahalotaibi/APK-Watch/releases/download/v1.1.8/APK-Watch-1.1.8.apk)
 
 Install the signed APK on Android 8.0+ (phone, tablet or Android TV). Allow installation from the selected installer when Android prompts. Existing installations signed with the same certificate can update in place.
 
@@ -20,9 +20,13 @@ Install the signed APK on Android 8.0+ (phone, tablet or Android TV). Allow inst
 - Screenshots and Start/Stop Preview on supported Android displays; timed recordings with a local recording library.
 - Dedicated Android TV layout, themed Settings, Backup & Restore, nine interface languages and Aurora color choices.
 
-## What's new in 1.1
+## What's new in 1.1.8
 
-[See full release notes](https://github.com/ahalotaibi/APK-Watch/releases/tag/v1.1).
+- Improved automatic update discovery and Android 9 signing-certificate compatibility.
+- Additional OpenAPK TV and Obtainium discovery references, with verified publisher release checks.
+- Improved TV tools, transfer verification, update receipts, and independent Aurora/Snow wallpaper motion controls.
+
+[See full release notes and checksums](https://github.com/ahalotaibi/APK-Watch/releases/tag/v1.1.8).
 
 ## Notes
 

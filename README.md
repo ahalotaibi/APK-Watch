@@ -8,6 +8,10 @@ Created by **3amer al3otaibi**.
 
 [**Latest official release**](https://github.com/ahalotaibi/APK-Watch/releases/latest) · [APK Watch 1.1.8 APK](https://github.com/ahalotaibi/APK-Watch/releases/download/v1.1.8/APK-Watch-1.1.8.apk)
 
+[![Get it on Obtainium](https://img.shields.io/badge/Obtainium-Get%20it-6E40C9?style=for-the-badge&logo=android&logoColor=white)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.amer.apkwatch%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fahalotaibi%2FAPK-Watch%22%2C%22author%22%3A%22ahalotaibi%22%2C%22name%22%3A%22APK%20Watch%22%7D)
+
+Obtainium installs the latest official release from this repository (currently v1.1.8) and keeps it updated.
+
 Install the signed APK on Android 8.0+ (phone, tablet or Android TV). Allow installation from the selected installer when Android prompts. Existing installations signed with the same certificate can update in place.
 
 ## Features
